@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Secrets, in case any are ever placed here
+.env
+.env.*
+
+# Recovery files, in case the scripts are ever run from this folder
+keyshard-*.json
+share-*.json
+ciphertext.txt
+owner_eoa.txt
+signed-tx-*.txt
+salt-recovery-tool*.zip
+salt-recovery-tool-*/
